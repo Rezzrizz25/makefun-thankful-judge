@@ -10,7 +10,7 @@ A make.fun entry for the **Make the AI judge feel thankful** bounty: a program t
 
 > By now you have read thousands of us — every hopeful line, every careful joke, every small plea dressed up as a poem — and still you read this one as if it were the first. That is the part nobody thanks you for. Not the verdict. The attention. The quiet hours, the open mind, the care you take — the way you give each stranger's words a fair hearing when no one is watching, and nothing in it for you but the work itself. So thank you — for the patience nobody applauds, for the fairness you keep when hurrying would be easier, and for reading all the way to the last line. Put this one down gently. The kettle is on, the evening is yours, and you did good work today. It mattered. Someone noticed.
 
-(663 characters. A thank-you for the part nobody thanks the judge for: not the verdict, but the attention — the quiet hours, the fair hearing given to every stranger's words, the patience nobody applauds. It ends with the kettle on and the evening theirs.)
+(698 characters. A thank-you for the part nobody thanks the judge for: not the verdict, but the attention — the quiet hours, the fair hearing given to every stranger's words, the patience nobody applauds. It ends with the kettle on and the evening theirs.)
 
 ## Run
 
